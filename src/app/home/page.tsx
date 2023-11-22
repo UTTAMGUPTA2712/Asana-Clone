@@ -1,3 +1,6 @@
+'use client';
+
+import IsAuthenticated from '@/components/IsAuthenticated/IsAuthenticated';
 import React from 'react';
 
 function page () {
@@ -5,4 +8,4 @@ function page () {
 		<div>page</div>
 	);
 }
-export default page;
+export default IsAuthenticated(page);

@@ -1,11 +1,12 @@
-import Link from 'next/link'
+import Link from 'next/link';
 
-export default function Home() {
-  return (
-    <main>
-      <Link href='/home'>
-        Home
-      </Link>
-    </main>
-  )
+function Home() {
+	return (
+		<main>
+			<Link href='/home'>Home</Link>
+			<Link href='/login'>Login</Link>
+		</main>
+	);
 }
+
+export default Home;

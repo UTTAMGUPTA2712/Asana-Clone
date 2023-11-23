@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#base-layout{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    min-width: 100vw;
+    min-height: 100vh;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: auto 1fr;
+    #app-bar-layout{
+        height: 100%;
+        width: 100%;
+        grid-column: 1 / span 2;
+        background-color: aqua;
+    }
+    #side-drawer-layout{
+        height: 100%;
+        width: 100%;
+        background-color: brown;
+    }
+}

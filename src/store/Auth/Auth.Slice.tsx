@@ -3,7 +3,7 @@ import { AppState } from '../store';
 // import { AppState } from "./store";
 
 const initialState = {
-	userId: null,
+	userId: localStorage.getItem('userId') || null,
 };
 
 export const authSlice = createSlice({

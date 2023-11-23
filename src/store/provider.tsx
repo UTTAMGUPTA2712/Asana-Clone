@@ -4,7 +4,7 @@ import { store } from "./store";
 import { persistStore } from "redux-persist";
 import { PersistGate } from "redux-persist/integration/react";
 
-export default function CreateProvider(props: CreateProviderType) {
+export default function ReduxProvider(props: ReduxProviderType) {
     const { children } = props;
     const persistor = persistStore(store);
 

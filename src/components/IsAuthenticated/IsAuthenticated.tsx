@@ -3,6 +3,7 @@
 import { useAppSelector } from '@/hooks';
 import { redirect } from 'next/navigation';
 import React, { useEffect } from 'react';
+import { Loader } from '@/components/Loader/';
 
 export default function IsAuthenticated(Component: any) {
     return function IsAuthenticated(props:any) {
@@ -11,7 +12,7 @@ export default function IsAuthenticated(Component: any) {
         useEffect(() => {
             if (!auth) return redirect('/login');
         });
-        if(!auth) return (<div>loading...</div>);
+        if(!auth) return (<Loader/>);
         return <Component {...props}/>;
     };
 }

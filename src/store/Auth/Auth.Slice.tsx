@@ -3,7 +3,7 @@ import { AppState } from '../store';
 // import { AppState } from "./store";
 
 const initialState = {
-	userId: localStorage.getItem('userId') || null,
+	userId: typeof window !== 'undefined' && window.localStorage.getItem('userId') || null,
 };
 
 export const authSlice = createSlice({
@@ -11,10 +11,12 @@ export const authSlice = createSlice({
 	initialState,
 	reducers:{
 		login:(state, action)=>{
+			window.localStorage.setItem('userId', action.payload);
 			state.userId = action.payload;
 		},
-		logout:()=>{
-			return initialState;
+		logout:(state)=>{
+			window.localStorage.removeItem('userId');
+			state.userId = null;
 		}
 	}
 });

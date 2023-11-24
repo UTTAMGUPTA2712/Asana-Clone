@@ -2,6 +2,6 @@ import React from 'react';
 import './SideDrawer.scss';
 export const SideDrawer = () => {
   return (
-    <div>SideDrawer</div>
+    <div id='sidedrawer-container'>SideDrawer</div>
   );
 };

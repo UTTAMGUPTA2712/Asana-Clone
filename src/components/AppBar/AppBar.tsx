@@ -1,7 +1,10 @@
 import React from 'react';
 import './AppBar.scss';
+
 export const AppBar = () => {
   return (
-    <div>AppBar</div>
+    <div id='app-bar-container'>
+      <button>Toggle</button>
+    </div>
   );
 };

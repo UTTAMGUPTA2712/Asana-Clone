@@ -1,0 +1,22 @@
+#search-container {
+    width: 100%;
+    max-width: 480px;
+    border: #6a696a 1px solid;
+    border-radius: 50px;
+    // box-sizing: content-box;
+    background-color: #3d3e40;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+
+    #search-input {
+        flex: 1;
+        height: 30px;
+        border: none;
+        font-size: 14px;
+        font-weight: 400;
+        background-color: transparent;
+        color: #f5f4f3;
+        outline: none;
+    }
+}
